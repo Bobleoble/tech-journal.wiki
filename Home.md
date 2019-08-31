@@ -1,7 +1,7 @@
 # Felix's Tech Journal
 ## Course Journal
 
-* [[SYS-255: System Admin & Network Services I]]
+* [[SYS-255: System Admin and Network Services I]]
 
 ***
 
