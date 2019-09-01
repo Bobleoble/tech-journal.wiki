@@ -3,5 +3,5 @@ _This lab was focused on using a Windows machine and [[OpnSense Firewall]] via v
 
 ***
 
-LAN Address: _10.0.5.2_  
-WAN Address: _10.0.17.x, 'x' a is student specific value_
+**LAN Address:** _10.0.5.2_  
+**WAN Address:** _10.0.17.x, 'x' a is student specific value_
