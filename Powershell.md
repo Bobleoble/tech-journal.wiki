@@ -1,0 +1,2 @@
+## Item Description
+_Windows Powershell is a terminal used that is similar to Command Prompt.  It was introduced in Windows 7, and has only grown since then.  It is generally more powerful than Command Prompt is, and even allows for a scripting environment._
