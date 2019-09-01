@@ -1,2 +1,2 @@
 ## Item Description
-_RFC1918 Networks, or names, are private IP reservations on networks.  The IPs are valid IP's, but they are not routable on the internet.  This means that they can still connect to devices, but are unable to send and receive information over the internet.  They can only send and receive over the network they are currently connected to._
+_RFC1918 Networks, or names, are private IP reservations on networks.  While the IPs are valid IP's, they are not routable on the internet.  This means that they can still connect to devices, but are unable to send and receive information over the internet.  They can only send and receive over the network they are currently connected to._
