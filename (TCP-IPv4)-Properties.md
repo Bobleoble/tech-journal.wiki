@@ -1,0 +1,2 @@
+## Item Description
+_The (TCP/IPv4) Properties panel on Windows allows the user to manually select which IP address they are routing through.  The properties default settings are to automatically obtain both the IP address and DNS address, however both can also be manually set here._
