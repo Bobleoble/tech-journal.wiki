@@ -7,6 +7,6 @@ _This lab was focused on using a Windows machine and [[OpnSense Firewall]] via v
 **WAN Address:** _10.0.17.x, 'x' is a student specific value_
 
 ## Researched Items
-* [[RFC1918]]
+* [[RFC1918 Networks]]
 * [[Powershell]]
 * [[Internet Protocol Version 4 Properties]]
