@@ -1,0 +1,2 @@
+## Item Description
+_The Top Level Domain Server, or TLD, is used when the [[Resolving Name Server]] doesn't know the IP of a domain name.  Say www.lego.com was searched, and the Resolving Name Server didn't know the IP.  It would refer to the com TLD, which would check the registrar.  If www.champlain.edu was searched, and the Resolving Name Server didn't know that IP either, it would refer to the edu TLD._
