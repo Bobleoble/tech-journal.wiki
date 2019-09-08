@@ -1,0 +1,2 @@
+## Item Description
+_Domain Name System, or DNS, is the method used by computers to obtain the IP address of a domain name.  The DNS is used very frequently and is essential to the internet working properly.  When you visit www.lego.com, the DNS is what's responsible for obtaining the IP address._
