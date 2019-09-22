@@ -5,6 +5,7 @@
 
 ## Guides
 * [[File Permissions]]
+* [[Securing SSH]]
 
 ***
 
