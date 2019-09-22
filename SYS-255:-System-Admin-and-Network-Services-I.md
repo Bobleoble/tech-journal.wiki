@@ -3,6 +3,11 @@
 
 ***
 
+## Guides
+* [[File Permissions]]
+
+***
+
 ## SYS-255 Terms A-Z
 * [[OpnSense Firewall]]
 * [[(TCP IPv4) Properties]]
