@@ -63,3 +63,12 @@
 * My PC, properties, settings, Change
 * **Computer Name: wks01-Felix**
 * **Domain: felix.local**
+* Restart Computer
+* Go to https://10.0.5.2 and bypass cert warning
+* System Wizard: General Information
+* Hostname: fw1-felix
+* Domain: felix.local
+* System Wizard: Configure WAN Interface
+* RFC1918 Networks: Uncheck Block private networks from entering via WAN
+* System Wizard: Set Root Password
+* Powershell: whoami, ping champlain.edu, hostname, 
