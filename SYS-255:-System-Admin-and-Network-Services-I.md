@@ -3,6 +3,10 @@
 
 ***
 
+## The Test of Truth Guide
+*[[Virtual Firewall and Windows 10 Configuration Guide]]
+
+
 ## Guides
 * [[File Permissions]]
 * [[Securing SSH]]
