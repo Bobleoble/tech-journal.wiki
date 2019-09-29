@@ -71,5 +71,5 @@
 * System Wizard: Configure WAN Interface
 * RFC1918 Networks: Uncheck Block private networks from entering via WAN
 * System Wizard: Set Root Password
-* Powershell: whoami, ping champlain.edu, hostname, 
-[[ADDS and DNS Guide]]
+* Powershell: whoami, ping champlain.edu, hostname
+* [[ADDS and DNS Guide]]
