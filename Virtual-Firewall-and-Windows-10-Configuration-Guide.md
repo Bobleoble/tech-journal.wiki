@@ -62,7 +62,6 @@
 * **Change Hostname**
 * My PC, properties, settings, Change
 * **Computer Name: wks01-Felix**
-* **Domain: felix.local**
 * Restart Computer
 * Go to https://10.0.5.2 and bypass cert warning
 * System Wizard: General Information
