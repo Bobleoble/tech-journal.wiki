@@ -54,3 +54,6 @@
 ### wks01 joining felix.local
 * Go to IPv4 Properties
 * Preferred DNS server: **10.0.5.5**
+* Ping fw01-felix.felix.local
+* Ping felix.local
+* 
