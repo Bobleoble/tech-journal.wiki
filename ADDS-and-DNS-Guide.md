@@ -56,4 +56,7 @@
 * Preferred DNS server: **10.0.5.5**
 * Ping fw01-felix.felix.local
 * Ping felix.local
-* 
+* Computer Name/Domain Changes -> Domain: **felix**
+* Sign in with felix.workman-adm
+* Restart wks01
+* [[Linux Configuration Guide]]
