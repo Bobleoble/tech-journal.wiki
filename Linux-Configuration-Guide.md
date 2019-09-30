@@ -27,3 +27,4 @@
 * ssh felix@dhcp01-felix
 * yes
 * log in as felix
+* [[DHCP Guide]]
