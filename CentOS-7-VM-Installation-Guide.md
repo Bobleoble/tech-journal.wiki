@@ -4,4 +4,5 @@
 * Network Adapter: **Bridged**, but not 'replicate physical connection'
 * Installation Destination: VMWare Virtual-Automatic Partition
 * Set Root passwords, and wait for install...
+* Once finished installing, right click -> manage -> clone
 ## [[Setting up Apache and HTTPD Guide]]
