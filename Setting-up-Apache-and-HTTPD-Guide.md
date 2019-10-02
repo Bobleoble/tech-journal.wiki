@@ -1,3 +1,4 @@
+## Host Machine
 * Run _**dhclient**_ for IP Address
 * Type _**ip addr**_ to check for IP
 * Install Apache with _**yum -y install httpd**_
