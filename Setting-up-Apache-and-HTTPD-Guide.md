@@ -6,3 +6,5 @@
 * _**firewall-cmd --reload**_
 * Verify 80 is open with _**firewall-cmd --query-port=80/tcp**_
 * Start httpd with _**systemctl start httpd**_
+* Visit IP Address of Host Machine to verify Apache is working
+### [[HTML Page Guide]]
