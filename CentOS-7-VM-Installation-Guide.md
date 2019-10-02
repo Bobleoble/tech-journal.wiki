@@ -5,4 +5,6 @@
 * Installation Destination: VMWare Virtual-Automatic Partition
 * Set Root passwords, and wait for install...
 * Once finished installing, right click -> manage -> clone
+* Name Original: **Workman_Host**
+* Name Clone: **Workman_CA**
 ## [[Setting up Apache and HTTPD Guide]]
