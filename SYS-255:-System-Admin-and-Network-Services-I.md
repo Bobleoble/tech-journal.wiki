@@ -11,6 +11,7 @@
 ## Guides
 * [[File Permissions]]
 * [[Securing SSH]]
+* [[Linux Domain Join]]
 
 ***
 
