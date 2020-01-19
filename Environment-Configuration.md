@@ -17,4 +17,19 @@ Domain Controller Configuration (ad01-felix):
 * Network Adapter 1 LAN
 * sconfig to access settings
 * press 8 for network settings, 1 for network adapter
-* s for static IP -> IP = 10.0.5.5, Netmask = 
+* s for static IP -> IP = 10.0.5.5, Netmask = 255.255.255.0, Gateway = 10.0.5.2, preferred DNS = 10.0.5.2
+* 2 for computer name
+* Change name to ad01-felix and restart
+* Select 5 to change Windows Update Settings to manual (m)
+* run powershell
+* use command _Install-WindowsFeature AD-Domain-Services -IncludeManagementTools_
+* Install forrest with _Install-ADDSForest -DomainName felix.local_
+* Join wks01-felix to Domain -> felix\administrator
+Management Machine Configuration (mgmt01):
+* IP = 10.0.5.10, Netmask = 255.255.255.0, Gateway = 10.0.5.2, DNS = 10.0.5.5
+* Hostname mgmt01-felix
+* Join it to the Domain
+* Server Manager -> Features -> Remote Server Administration Tools, Role Administration Tools, ADDS Tools, DHCP Server Tools, DNS Server Tools, File Service Tools
+* Add ad01 as server
+* Add 2 domain users (felix.workman & felix.workman-adm)
+* Create DNS records for the zones (A and PTR for each connected machine)
