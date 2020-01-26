@@ -1,3 +1,4 @@
-## Lab00
+## Labs
+* [[Lab00]]
 * [[Environment Configuration]]
 * [[Researched Topics]]
