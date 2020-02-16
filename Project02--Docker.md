@@ -1,6 +1,8 @@
 ## Docker Project Overview:
 _For my docker project, I created a Teamspeak Server.  Teamspeak is a VOIP client, but it also allows for text based chatting.  This project was done using docker-compose, and allows users on the network to join the network's teamspeak server!  What purpose does it actually serve if I'm the only one using the network?  There isn't one.  But, it's still really cool, and while I couldn't use voice chat (microphones can't go into the Horizon client), the chat still worked._
 
+* **[Teamspeak hub.docker Page](https://hub.docker.com/_/teamspeak)**
+
 ## Build Documentation for Docker + Teamspeak Server
 **Ensure Docker is setup correctly before the following, and that docker-compose is installed.**
 
