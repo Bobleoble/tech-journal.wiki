@@ -53,3 +53,6 @@ _This will start the server, along with the database.  Once the terminal states 
 * **Server Password: teamspeak**
 
 _And that's it!  Any machine on the network should be able to connect using the IP of the docker machine.  Again, I have no idea why the hostname of the docker machine didn't work, but it seems to be related to teamspeak taking quite some time to recognize hostnames (I saw upwards of 48 hours online)._
+
+_Here is a rather short Demonstration of the Teamspeak Server in action:_
+* **[Demo Video](https://drive.google.com/file/d/1VBo1rNjox60UHRhWtegC6dgT47lFQiyk/view?usp=sharing)**
