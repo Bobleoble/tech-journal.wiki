@@ -42,6 +42,17 @@ _Store this keypair to the default location.  From there, add, commit, and push 
 
 ### Creating SSH Script:
 
-_Create a script (sh) file, and put the desired scripting information into it._
+_Create a script (sh) file, and put the desired scripting information into it.  The script should be able to create a user for the original machine with the private key to be able to access and download the public key from the repository, store it for use._
 * **[Example SSH Script](https://github.com/Bobleoble/tech-journal/blob/master/SYS-265/linux/centos7/secure-ssh.sh)**
 
+_To run the script, use **./[scriptName] [username]**_
+* **./secure-ssh testuser**
+
+***
+
+###
+
+_Connect to this new user from the original machine using ssh.  In this example, my private key is stored on the web01 machine, and I have created a testuser user on the docker01 machine.  From web01, I ran the following:_
+* **ssh testuser@docker01-felix**
+
+_And that's it!  You should now be able to ssh into machines that are capable of running that script._
