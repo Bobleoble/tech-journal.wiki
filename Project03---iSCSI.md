@@ -6,11 +6,11 @@ _iSCSI, or **I**nternet **S**mall **C**omputer **S**ystems **I**nterface, is a T
 * **1** PfSense Firewall machine (optional - but not used for iSCSI)
 * **1** Microsoft Windows 10 Workstation machine (optional - but not used for iSCSI)
 ### Networking:
-* iSCSI Target Server: **10.0.5.5**
-* iSCSI Initiator Server (1): **10.0.5.7**
-* iSCSI Initiator Server (2): **10.0.5.9**
-* Pfsense Firewall: **10.0.5.2**
-* Windows 10 Workstation: **10.0.5.100**
+* iSCSI Target Server: **10.0.5.5** -> srv01
+* iSCSI Initiator Server (1): **10.0.5.7** -> srv02
+* iSCSI Initiator Server (2): **10.0.5.9** -> srv03
+* Pfsense Firewall: **10.0.5.2** -> fw01
+* Windows 10 Workstation: **10.0.5.100** -> wks01
 
 _Ensure that the machines have a valid Default Gateway and DNS.  In our case, this was **10.0.5.2** and **10.0.5.5**._
 ## iSCSI Build Guide:
@@ -38,4 +38,14 @@ _Ensure that the machines have a valid Default Gateway and DNS.  In our case, th
 * For the size, it's recommended to just do the simple option of making the Volume size the same as the Available Capacity.  Select Next.  Select a Drive letter, and click Next again.
 * For the File system, choose **NTFS**.  For the Allocation unit size select **Default**.  Then, name the Volume label.  Select Next.
 * Select Create, and then wait for the volume to be created.  When this is complete, click Close.
-###
+### Accessing the Volume:
+* To access the volume, open File Explorer on an Initiator.  Then, go to **This PC**.  The volume should be located there.
+* It is important to note that only one Initiator can be safely connected to the Target machine at a time.  In order to change which Initiator is connected, right click the disk, and select **Bring Offline**, and then choose the other Initiator's disk and select **Bring Online** from the Target machine.
+## Test Script:
+* Begin with both Initiator volumes offline.
+* Bring srv02's volume online.
+* Upload file to srv02 Initiator's volume.
+* Bring down srv02's volume, and bring online srv03's volume.
+* Check to see if the file is now available to srv03 within its volume.
+### Demo Video:
+[iSCSI Demonstration Video](https://drive.google.com/file/d/1Dsmhzrh4HTtuIZKAn_mnpoluhciKNIna/view?usp=sharing)
