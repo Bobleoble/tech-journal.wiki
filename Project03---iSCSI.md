@@ -28,5 +28,14 @@ _Ensure that the machines have a valid Default Gateway and DNS.  In our case, th
 * Log in to the other machine being used as a server, and prepare to configure it by opening Server Manager.
 * Go to **Tools -> iSCSI Initiator**.  If you are prompted by a dialogue, select **Yes**.
 * Now, select the **Discovery** tab at the top of the menu.  Select **Discover Portal**, and enter the **IP Address** or the iSCSI target server.  For example, **10.0.5.2**, with the default port of **3260**.  Select advanced, and set the Local adapter to **Microsoft iSCSI Initiator**, and the Initiator IP to the IP of the server being used.  For example, 10.0.5.7.  Click OK, and then OK again to exit the Discover Portal.
-* Go to the **Targets** tab at the top of the menu.  Here, there should be a Discovered target in the center of the menu.  Select it, and click **Connect**.  Select advanced, and ensure that the Local adapter is set to **Microsoft iSCSI Initiator**, the Initiator IP is the IP of the server being used (10.0.5.7), and the Target portal IP is the target server's IP (10.0.5.5).
-* 
+* Go to the **Targets** tab at the top of the menu.  Here, there should be a Discovered target in the center of the menu.  Select it, and click **Connect**.  Select advanced, and ensure that the Local adapter is set to **Microsoft iSCSI Initiator**, the Initiator IP is the IP of the server being used (10.0.5.7), and the Target portal IP is the target server's IP (10.0.5.5).  Click OK, and then OK again.
+* Select the **Volumes and Devices**, and select **Auto Configure** towards the bottom of the menu.  Click OK to close the Initiator Properties menu.
+### Creating a Volume:
+* On the iSCSI Initiator select **File and Storage Services** and click on **Disks**.  There should be a disk that has the Bus Type of iSCSI, with the size of the drive created previously.
+* Right click it, and select **Bring Online**.  If there is a dialogue, select **Yes**.  Right click it again, and select **Initialize**.  Click on **Yes** once again.
+* In the bottom right of Server Manager, in the Volumes section, select _To create a volume, start the New Volume Wizard_.
+* Select Next, select the disk being used for iSCSI, and select Next again.
+* For the size, it's recommended to just do the simple option of making the Volume size the same as the Available Capacity.  Select Next.  Select a Drive letter, and click Next again.
+* For the File system, choose **NTFS**.  For the Allocation unit size select **Default**.  Then, name the Volume label.  Select Next.
+* Select Create, and then wait for the volume to be created.  When this is complete, click Close.
+###
