@@ -5,7 +5,7 @@ _iSCSI, or **I**nternet **S**mall **C**omputer **S**ystems **I**nterface, is a T
 * **3** Microsoft Windows Server 2016 machines
 * **1** PfSense Firewall machine (optional - but not used for iSCSI)
 * **1** Microsoft Windows 10 Workstation machine (optional - but not used for iSCSI)
-#### Networking:
+### Networking:
 * iSCSI Target Server: **10.0.5.5**
 * iSCSI Initiator Server (1): **10.0.5.7**
 * iSCSI Initiator Server (2): **10.0.5.9**
@@ -17,5 +17,11 @@ _Ensure that the machines have a valid Default Gateway and DNS.  In our case, th
 ### Install iSCSI Target Server
 * Choose a valid server machine to do this on.  Needing to change it in the future is a pain.
 * On Server Manager, on that machine, go to **Tools -> iSCSI**.  This will open the Add Roles and Features Wizard with the relevant iSCSI options for a target server.  Then, run through the wizard and complete the install.
-* After that, an iSCSI page will be visible as one of the far left options on Server Manager.  Select it, and choose _To create an iSCSI virtual disk, start the New iSCSI Virtual Disk Wizard_.  It won't be easy to miss.
-* 
+* After that, an iSCSI page will be visible as one of the far left options on Server Manager.  Select it, and choose _To create an iSCSI virtual disk, start the New iSCSI Virtual Disk Wizard_.  It will be hard to miss.
+* Select a target disk, for example the **C:** drive, and select Next.
+* Choose a disk name, for example **Data**, add an optional description, and then select Next again.
+* Now, pick the size for the disk.  A good test size would be 10 GB.  A **Fixed Size** is recommended when the size is lower, but a **Dynamically Expanding** drive is good for low intensity, large size drives.  Click Next.
+* If an existing iSCSI target doesn't already exist, select **New iSCSI target**, and click Next. Then, enter a name, and select Next again.
+* This is where you have to grant access for servers to become an initiator, and therefore connect to the target.  Select **Add**, and choose **Enter a value for the selected type** at the bottom.  Change the type to **IP Address**, and enter them.  For example, **10.0.5.7** and **10.0.5.9**, each entered separately.  Press OK, and then finish the wizard by just continuing on.
+* The target server has now been fully configured!  Good Work!
+##
