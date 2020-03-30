@@ -14,7 +14,7 @@ _iSCSI, or **I**nternet **S**mall **C**omputer **S**ystems **I**nterface, is a T
 
 _Ensure that the machines have a valid Default Gateway and DNS.  In our case, this was **10.0.5.2** and **10.0.5.5**._
 ## iSCSI Build Guide:
-### Install iSCSI Target Server
+### Install iSCSI Target Server:
 * Choose a valid server machine to do this on.  Needing to change it in the future is a pain.
 * On Server Manager, on that machine, go to **Tools -> iSCSI**.  This will open the Add Roles and Features Wizard with the relevant iSCSI options for a target server.  Then, run through the wizard and complete the install.
 * After that, an iSCSI page will be visible as one of the far left options on Server Manager.  Select it, and choose _To create an iSCSI virtual disk, start the New iSCSI Virtual Disk Wizard_.  It will be hard to miss.
@@ -24,4 +24,9 @@ _Ensure that the machines have a valid Default Gateway and DNS.  In our case, th
 * If an existing iSCSI target doesn't already exist, select **New iSCSI target**, and click Next. Then, enter a name, and select Next again.
 * This is where you have to grant access for servers to become an initiator, and therefore connect to the target.  Select **Add**, and choose **Enter a value for the selected type** at the bottom.  Change the type to **IP Address**, and enter them.  For example, **10.0.5.7** and **10.0.5.9**, each entered separately.  Press OK, and then finish the wizard by just continuing on.
 * The target server has now been fully configured!  Good Work!
-##
+### Setting up Initiator(s):
+* Log in to the other machine being used as a server, and prepare to configure it by opening Server Manager.
+* Go to **Tools -> iSCSI Initiator**.  If you are prompted by a dialogue, select **Yes**.
+* Now, select the **Discovery** tab at the top of the menu.  Select **Discover Portal**, and enter the **IP Address** or the iSCSI target server.  For example, **10.0.5.2**, with the default port of **3260**.  Select advanced, and set the Local adapter to **Microsoft iSCSI Initiator**, and the Initiator IP to the IP of the server being used.  For example, 10.0.5.7.  Click OK, and then OK again to exit the Discover Portal.
+* Go to the **Targets** tab at the top of the menu.  Here, there should be a Discovered target in the center of the menu.  Select it, and click **Connect**.  Select advanced, and ensure that the Local adapter is set to **Microsoft iSCSI Initiator**, the Initiator IP is the IP of the server being used (10.0.5.7), and the Target portal IP is the target server's IP (10.0.5.5).
+* 
