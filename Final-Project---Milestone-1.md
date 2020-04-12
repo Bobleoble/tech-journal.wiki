@@ -21,4 +21,15 @@ _The firewall (fw1) was configured as a standard pfsense machine.  Both wk1 and 
 * Primary DNS: 10.0.5.5
 * Alternative DNS: 127.0.0.1
 ### Configuring dc1 as Primary Domain Controller:
-*
+* After network settings are configured, start a Powershell session.
+* Use the command: `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` to install ADDS
+* Create a forest by using the command: `Install-ADDSForest -DomainName [domain.local]`
+* Join the domain on all of the machines.
+### Configuring dc2 as Backup Domain Controller:
+* Add dc2 to the domain previously created.
+* On mgmt1, using Server Manager, add dc2 to the list of servers, and install the ADDS role on it.
+* Once complete, Server Manager will prompt you to **Promote this server to a domain controller**.  Select it.
+* In the menu that appears, select **Add a domain controller to an existing domain**, and **Change** the current credentials to match dc1 administrator information.  Select Next.
+* Keep the default settings, but create a DSRM password.  Click Next all the way through to the Prerequisites Check.
+* Assuming everything passes the check, select Install.
+* Now, as long as the Alternative DNS is set to the IP Address of the Backup Domain Controller, if dc1 goes down, there will still be a Domain Controller active.
