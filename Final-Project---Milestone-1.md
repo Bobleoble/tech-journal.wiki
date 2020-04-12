@@ -1,10 +1,10 @@
 # Milestone 1
 ## Machine Configuration
-_The Firewall (fw1) was configured as a standard Pfsense machine.  Both wk1 and wk2 are not necessary to the network configuration other than testing, and are standard Windows machines connected to a domain.  Said domain is created on dc1, the Primary Domain Controller, with dc2 being the Backup Domain Controller in the event that dc1 goes down.  The mgmt1 server is a Windows server and is in control of both dc1 and dc2, both of which are also Windows servers.  The Primary DNS for all machines other than Domain Controllers must be the address of the Primary Domain Controller, dc1, with the Alternative DNS being the address of the Backup Domain Controller, dc2._
+_The Firewall (fw1) was configured as a standard Pfsense machine.  Both w1 and w2 are not necessary to the network configuration other than testing, and are standard Windows machines connected to a domain.  Said domain is created on dc1, the Primary Domain Controller, with dc2 being the Backup Domain Controller in the event that dc1 goes down.  The mgmt1 server is a Windows server and is in control of both dc1 and dc2, both of which are also Windows servers.  The Primary DNS for all machines other than Domain Controllers must be the address of the Primary Domain Controller, dc1, with the Alternative DNS being the address of the Backup Domain Controller, dc2._
 ### Machine Addresses:
 * **fw1**: 10.0.5.2
-* **wk1**: 10.0.5.50
-* **wk2**: 10.0.5.51
+* **w1**: 10.0.5.50
+* **w2**: 10.0.5.51
 * **dc1**: 10.0.5.5
 * **dc2**: 10.0.5.6
 * **mgmt1**: 10.0.5.10
@@ -33,7 +33,7 @@ _The Firewall (fw1) was configured as a standard Pfsense machine.  Both wk1 and 
 * Keep the default settings, but create a DSRM password.  Click Next all the way through to the Prerequisites Check.
 * Assuming everything passes the check, select Install.
 * Now, as long as the Alternative DNS is set to the IP Address of the Backup Domain Controller, if dc1 goes down, there will still be a Domain Controller active.
-
+## RVTM:
 | Requirement/POC  | Test | Expected Results | Actual Results | Pass/Fail |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. | We turned off DC1 and logged into W1 and W2, then turned DC1 back on, turned DC2 off and logged into W1 and W2, showing the redundancy of ADDS if either went down. | Login to WKS1 and WKS2 should be successful as the other domain controller should take over for the one that went down. |  |  |
+| Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. | We turned off DC1 and logged into W1 and W2, then turned DC1 back on, turned DC2 off and logged into W1 and W2, showing the redundancy of ADDS if either went down. | Login to W1, and W2, should be successful as the other domain controller should take over for the one that went down. | Login was successful on both W1 and W2 while DC1 was down and DC2 was up, and vice versa | Pass |
