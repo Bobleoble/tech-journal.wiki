@@ -23,5 +23,5 @@ _The dhcp01 (CentOS 7 Minimal) machine handled the range of 10.0.5.100 to 10.0.5
 ## RVTM:
 | Requirement/POC  | Test | Expected Results | Actual Results | Pass/Fail |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| DHCP1 and DHCP2 should provide DHCP services to your LAN. | To test this, we'll run ipconfig /all which shows the IP configuration, including the DHCP server providing the IP address to the machine. | On W1, show that its DHCP Server is 10.0.5.15.  On W2, show that its DHCP Server is 10.0.5.16 | actual results here | pass or fail here |
+| DHCP1 and DHCP2 should provide DHCP services to your LAN. | To test this, we'll run ipconfig /all which shows the IP configuration, including the DHCP Server providing the IP address to the machine. | On W1, show that its DHCP Server is 10.0.5.15.  On W2, show that its DHCP Server is 10.0.5.16 | actual results here | pass or fail here |
 | Should be able to release and renew current IP configuration and DHCP should be able to assign a new IP to the machine while one of the DHCP's is down. | for W1 ipconfig /release and ipconfig /renew and then do the same for the second workstation machine| It is expected that DHCP will renew the IP's for these machines | actual results here | pass or fail here |
