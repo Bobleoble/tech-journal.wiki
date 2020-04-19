@@ -6,3 +6,11 @@ _The dhcp01 (CentOS 7 Minimal) machine handled the range of 10.0.5.100 to 10.0.5
 * **dhcp02**: 10.0.5.16
 * **mgmt02**: 10.0.5.11
 * **util01**: 10.0.5.21
+### Configuring dhcp01 dhcpd.conf file:
+* Locate the _dhpcd.conf_ - usually found in _/etc/dhcp/dhcpd.conf_
+* Replace it with [dhcpd.conf](https://github.com/Bobleoble/tech-journal/blob/master/SYS-265/dhcpd.conf)
+### Configuring dhcp01 dhcpd.conf file:
+* Locate the _dhpcd.conf_ - usually found in _/etc/dhcp/dhcpd.conf_
+* Replace it with [dhcpd.conf](https://github.com/Bobleoble/tech-journal/blob/master/SYS-265/dhcpd.conf)
+* Edit the new _dhcpd.conf_ file and replace the first range with _10.0.5.101_ and the second with _10.0.5.150_.
+* **Note that all of these ranges are simply for verifying that both dhcp servers are functional.  This configuration is not recommended for a practical setup.**
