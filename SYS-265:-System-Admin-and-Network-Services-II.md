@@ -8,3 +8,4 @@
 * [[Lab05 - Automation with Ansible]]
 * [[Project03 - iSCSI]]
 * [[Final Project - Milestone 1]]
+* [[Final Project - Milestone 2]]
