@@ -14,3 +14,9 @@ _The dhcp01 (CentOS 7 Minimal) machine handled the range of 10.0.5.100 to 10.0.5
 * Replace it with [dhcpd.conf](https://github.com/Bobleoble/tech-journal/blob/master/SYS-265/dhcpd.conf)
 * Edit the new _dhcpd.conf_ file and replace the first range with _10.0.5.101_ and the second with _10.0.5.150_.
 * **Note that all of these ranges are simply for verifying that both dhcp servers are functional.  This configuration is not recommended for a practical setup.**
+### Installation of Ansible onto mgmt02:
+* sudo apt-add-repository ppa:ansible/ansible
+* sudo apt-get update
+* sudo apt-get install sshpass ansible -y
+* sudo apt-get install python-pip python-setuptools -y
+* sudo pip install wheel pywinrm pywinrm[kerberos]
