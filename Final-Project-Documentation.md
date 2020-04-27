@@ -11,3 +11,7 @@ _A complete medium sized enterprise created from scratch over the course of thre
 * [[CentOS 7 Util Machine]] - **10.0.5.21**
 * [[Ubuntu Docker Machine]] - **10.0.5.60**
 * [[Ubuntu Ansible Machine]] - **10.0.5.11**
+## Domain Group Policies
+* [[Remote Desktop]]
+* [[Wallpaper]]
+* [[Roaming Profiles]]
