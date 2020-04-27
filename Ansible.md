@@ -6,3 +6,5 @@
 * Create another folder inside, called **roles**.
 * Create a [utilap.yml](https://raw.githubusercontent.com/Bobleoble/tech-journal/master/SYS-265/utilap.yml) playbook.
 * In order to run it, use `ansible-playbook -i inventoryU.txt roles/utilap.yml --extra-vars "ansible_sudo_pass=unlucky"`.
+* In order to ping every linux device, run `ansible all -m ping -i inventory.txt`.
+* In order to ping every windows device, run `ansible windows -i inventoryW.txt -m win_ping --ask-pass`.
