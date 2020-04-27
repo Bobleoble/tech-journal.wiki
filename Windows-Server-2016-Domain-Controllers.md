@@ -22,3 +22,11 @@ _The Domain Controllers serve as the actual server that houses the Domain Forest
 * Open a powershell session with the `powershell` command.
 * Install ADDS with `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`.
 * Install Forest with `Install-ADDSForest -DomainName unlucky.local`.
+
+## Setting dc02 up as Backup Domain Controller
+* Add dc02 to the domain previously created.
+* On mgmt01, using Server Manager, add dc02 to the list of servers, and install the ADDS role on it.
+* Once complete, Server Manager will prompt you to **Promote this server to a domain controller**.  Select it.
+* In the menu that appears, select **Add a domain controller to an existing domain**, and **Change** the current credentials to match dc01 administrator information.  Select Next.
+* Keep the default settings, but create a DSRM password.  Click Next all the way through to the Prerequisites Check.
+* Assuming everything passes the check, select Install.
