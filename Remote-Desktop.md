@@ -8,5 +8,8 @@
 * The connection should be **Allowed**.
 * Deselect **Public**, so that public networks are not dangerous.
 * Name it whatever you please.
-## Enabling Remote Desktop
-*
+## Enabling Remote Desktop with Security
+* Computer Configuration > Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections.
+* Double click **Allow users to connect remotely by using Remote Desktop Services**.
+* **Enable** it.
+* Leave the _Connections_ page, and find the _Security_ page, and double click **Require user authentication for remote connections by using Network Level Authentication**.
