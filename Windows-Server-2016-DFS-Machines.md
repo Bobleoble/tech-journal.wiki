@@ -24,4 +24,10 @@ _These two machines are used to house data for the other machines on the network
 * Install **DFS Management Tools Feature** on mgmt01.
 * Install **DFS Namespace and DFS Replication** on mgmt01.
 * Install **DFS Replication** for both dfs01, and dfs02.
-*
+* Open DFS Management Console on mgmt01.
+* Create a New Namespace on **mgmt01**, naming it **dfsshare**.
+* Select **Edit Settings** and ensure that **All users have read and write permissions** is selected.
+* Keep the defaults, and finish the creation of the Namespace.
+* Create a folder in the Namespace, and name it **Roaming Profiles**, with the folder targets being **\\dfs01-unlucky\dfs01**, and **\\dfs02-unlucky\dfs02**.
+* Select **Yes** for creating a Replication Group.
+* When going through the Replication Wizard, make sure that the Primary Meber is **DFS01-UNLUCKY**!!!
