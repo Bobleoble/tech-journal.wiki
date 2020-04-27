@@ -4,11 +4,11 @@ _These aren't used for administration purposes, but rather for users if they wer
 **wks01 configuration**
 * Hostname: **wks01-unlucky**
 * IP Address: **Provided by DHCP range between 10.0.5.100 and 10.0.5.150**
-* DNS Address: **10.0.5.5**
-* Alternate Address: **10.0.5.6**
+* Primary DNS Address: **10.0.5.5**
+* Alternate DNS Address: **10.0.5.6**
 
 **wks02 configuration**
 * Hostname: **wks02-unlucky**
 * IP Address: **Provided by DHCP range between 10.0.5.100 and 10.0.5.150**
-* DNS Address: **10.0.5.5**
-* Alternate Address: **10.0.5.6**
+* Primary DNS Address: **10.0.5.5**
+* Alternate DNS Address: **10.0.5.6**
