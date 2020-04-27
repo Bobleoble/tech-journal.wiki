@@ -13,3 +13,4 @@
 * Double click **Allow users to connect remotely by using Remote Desktop Services**.
 * **Enable** it.
 * Leave the _Connections_ page, and find the _Security_ page, and double click **Require user authentication for remote connections by using Network Level Authentication**.
+* **Enable** it.
