@@ -8,6 +8,6 @@ _A complete medium sized enterprise created from scratch over the course of thre
 * [[Windows Server 2016 DFS Machines]] - **10.0.5.50** and **10.0.5.51**
 * [[CentOS 7 DHCP Machines]] - **10.0.5.15** and **10.0.5.16**
 * [[Windows Server 2016 MGMT Machine]] - **10.0.5.10**
-* [[CentOS 7 UTIL Machine]] - **10.0.5.21**
+* [[CentOS 7 Util Machine]] - **10.0.5.21**
 * [[Ubuntu Docker Machine]] - **10.0.5.60**
 * [[Ubuntu Ansible Machine]] - **10.0.5.11**
