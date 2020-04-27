@@ -12,6 +12,7 @@ _A complete medium sized enterprise created from scratch over the course of thre
 * [[Ubuntu Docker Machine]] - **10.0.5.60**
 * [[Ubuntu Ansible Machine]] - **10.0.5.11**
 ## Domain Group Policies
+After any of the below, run **gpupdate /force** to update the Group Policy on that machine.  This must be done after any Group Policy is completed.  After running the command, relog.
 * [[Remote Desktop]]
 * [[Wallpaper]]
 * [[Roaming Profiles]]
