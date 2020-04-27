@@ -8,3 +8,4 @@ _This machine uses Server Manager in order to control other servers such as the 
 * Alternate DNS Server: **10.0.5.6**
 * Domain: **unlucky.local**
 * Hostname: **dc01-unlucky**
+
