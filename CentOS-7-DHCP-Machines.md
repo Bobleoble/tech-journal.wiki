@@ -24,5 +24,5 @@ _These two machines are simply used to provide IP Addresses to any machines not 
 **dhcp02 dhcpd.conf file**
 * Locate the _dhpcd.conf_ - usually found in _/etc/dhcp/dhcpd.conf_
 * Replace it with [dhcpd.conf](https://raw.githubusercontent.com/Bobleoble/tech-journal/master/SYS-265/dhcpd.conf)
-* Edit the new _dhcpd.conf_ file and replace the first range with _10.0.5.101_ and the second with _10.0.5.150_.
+* Edit the new _dhcpd.conf_ file and replace the first range with **10.0.5.101** and the second with **10.0.5.150**.
 * **Note that all of these ranges are simply for verifying that both dhcp servers are functional.  This configuration is not recommended for a practical setup.**
