@@ -16,3 +16,12 @@ _These two machines are used to house data for the other machines on the network
 * Primary DNS Address: **10.0.5.5**
 * Alternate DNS Address: **10.0.5.6**
 * Domain: unlucky.local
+
+## Getting DFS Working
+* Install the **File Server Role** on both dfs01 and dfs02.
+* Using computer management on dfs01, make a new Share called **dfs01**, with a path of **C:\dfs01**, with everyone having full access.
+* Do the same thing for dfs02, and change the names accordingly.
+* Install **DFS Management Tools Feature** on mgmt01.
+* Install **DFS Namespace and DFS Replication** on mgmt01.
+* Install **DFS Replication** for both dfs01, and dfs02.
+*
