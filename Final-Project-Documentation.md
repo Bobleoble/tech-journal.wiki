@@ -19,3 +19,5 @@ After any of the below, run **gpupdate /force** to update the Group Policy on th
 ## Docker
 Basic Teamspeak server that allows for communication between workstation machines.
 * [[Docker]]
+## Ansible
+* [[Ansible]]
