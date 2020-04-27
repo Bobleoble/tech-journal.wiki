@@ -7,9 +7,11 @@ _These aren't used for administration purposes, but rather for users if they wer
 * IP Address: **Provided by DHCP range between 10.0.5.100 and 10.0.5.150**
 * Primary DNS Address: **10.0.5.5**
 * Alternate DNS Address: **10.0.5.6**
+* Domain: unlucky.local
 
 **wks02 configuration**
 * Hostname: **wks02-unlucky**
 * IP Address: **Provided by DHCP range between 10.0.5.100 and 10.0.5.150**
 * Primary DNS Address: **10.0.5.5**
 * Alternate DNS Address: **10.0.5.6**
+* Domain: unlucky.local
