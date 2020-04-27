@@ -30,4 +30,5 @@ _These two machines are used to house data for the other machines on the network
 * Keep the defaults, and finish the creation of the Namespace.
 * Create a folder in the Namespace, and name it **Roaming Profiles**, with the folder targets being **\\dfs01-unlucky\dfs01**, and **\\dfs02-unlucky\dfs02**.
 * Select **Yes** for creating a Replication Group.
-* When going through the Replication Wizard, make sure that the Primary Meber is **DFS01-UNLUCKY**!!!
+* When going through the Replication Wizard, make sure that the Primary Meber is **DFS01-UNLUCKY**!!!  Select Full Mesh when prompted.
+* Finish the creation using the defaults.
