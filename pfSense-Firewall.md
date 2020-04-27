@@ -1,6 +1,7 @@
 # pfSense Firewall Configuration
 _The pfSense Firewall acts as the default gateway for all machines on the network, and thus acts as the firewall between the general internet and all machines on the network._
 
+## Network Configuration
 **WAN**
 * IP Address: **10.0.17.13/24**
 * Upstream Gateway: **10.0.17.2**
