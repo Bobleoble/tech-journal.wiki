@@ -17,4 +17,5 @@ After any of the below, run **gpupdate /force** to update the Group Policy on th
 * [[Wallpaper]]
 * [[Roaming Profiles]]
 ## Docker
+Basic Teamspeak server that allows for communication between workstation machines.
 * [[Docker]]
