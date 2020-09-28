@@ -1,4 +1,4 @@
-## DHCP - How to create pools:
+## DHCP Pool Configuration:
 * Default Gateway: Router address of specific VLAN
 * DNS: If using DNS, enter server address.  Otherwise, enter 0.0.0.0
 * Start IP Address: First IP to assign.  Good starting points could be x.x.x.50, for example.
