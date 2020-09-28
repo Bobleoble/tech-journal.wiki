@@ -9,4 +9,4 @@
   - Type: A Record
   - Name: ns.station-sixty-six.com
   - Address: 10.66.6.30
-* To make DNS function with the DHCP server, you have to edit each ser
+* To make DNS function with the DHCP server, you have to edit each pool to use the address of that DNS server.
