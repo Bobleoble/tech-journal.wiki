@@ -33,7 +33,7 @@ R0(config-if)#exit
 
 ## Routing Configuration on Routers
 * On Router R1, run `R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1` (example).
-* On Router R0, Run `R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2` (example).
+* On Router R0, run `R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2` (example).
 
 **Configure Inside and Outside interfaces on Router R1:**
 ```
