@@ -1,5 +1,5 @@
 ## Configuring interfaces on Routers
-**The following is an example of the router doing the translating, which will be called R1**
+**The following is an example of the router doing the translating, which will be called R1:**
 ```
 Router>enable
 Router#configure terminal
@@ -14,7 +14,7 @@ R1(config-if)#no shutdown
 R1(config-if)#exit
 ```
 
-**The following is an example of a router going to the above router, which will be called R0**
+**The following is an example of a router going to the above router, which will be called R0:**
 ```
 Router>enable
 Router#configure terminal
@@ -32,13 +32,8 @@ R0(config-if)#exit
 ```
 
 ## Routing Configuration on Routers
-**On Router R1:**
-
-`R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1`
-
-**On Router R0:**
-
-`R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2`
+* On Router R1, run `R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1` (example).
+* On Router R0, Run `R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2` (example).
 
 **Configure Inside and Outside interfaces on Router R1:**
 ```
@@ -49,6 +44,4 @@ R1(config)#interface serial 0/0/0
 R1(config-if)#ip nat outside
 R1(config-if)#exit
 ```
-**Create Static Rule on Router R1:**
-
-`R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
+* Create Static Rule on Router R1 by running `R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1` (example).
