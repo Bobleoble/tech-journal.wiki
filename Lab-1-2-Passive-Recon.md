@@ -8,4 +8,6 @@
 * Netcraft.com:
   - Netcraft.com's 'What's that site running' section provides more information.
   - [Handy-Dandy Link](https://sitereport.netcraft.com/)
-  
+* metagoofil:
+  - Can be used to find and download specific file types from a domain.
+  - Basic command syntax: **_metagoofil -d [domain] -t[type] -n[download limit]_**.
