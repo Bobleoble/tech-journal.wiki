@@ -1,4 +1,4 @@
-## Notable Tools Used:
+## Notable Tools Used
 * theHarvester:
   - Used in early stage recon to gather information.
   - Basic command syntax: **_theHarvester -d [domain]_**.
